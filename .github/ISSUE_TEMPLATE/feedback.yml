@@ -1,0 +1,30 @@
+name: Feedback
+description: Report a problem, a wrong price or an idea
+body:
+  - type: markdown
+    attributes:
+      value: This is public. Remove anything you do not want to share, such as character names in screenshots.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Say what you were doing and what you expected. You can paste a screenshot here.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Addon version
+  - type: input
+    id: market
+    attributes:
+      label: Realm and faction
+  - type: input
+    id: prices
+    attributes:
+      label: Price age
+  - type: textarea
+    id: error
+    attributes:
+      label: Latest saved error
+      description: Filled in by the addon. It may be unrelated.
