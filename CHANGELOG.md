@@ -2,6 +2,16 @@
 
 What changed in each version for testers, newest first. A number such as #4 is the report that led to the change.
 
+## 1.5.25 · 31 December 2026
+
+**Improved**
+- Merchant deals in Deals show the profit on every listing, and the panel beside them counts only what you are about to buy.
+- Merchant deals only suggest buying listings at least 5% under what the merchant pays.
+
+**Fixed**
+- The 7D and 30D charts show prices for every item, not only craftable items and materials.
+- The last row in Settings no longer runs off the bottom of the window.
+
 ## 1.5.22 · 31 December 2026
 
 **Fixed**
