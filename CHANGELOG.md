@@ -2,6 +2,11 @@
 
 What changed in each version for testers, newest first. A number such as #4 is the report that led to the change.
 
+## 1.5.22 · 31 December 2026
+
+**Fixed**
+- Sell no longer goes empty for a few seconds after you post, and it selects the next item to post in the order you see.
+
 ## 1.5.21 · 31 December 2026
 
 This is the first stable version. Since the 1.3.7 test version:
