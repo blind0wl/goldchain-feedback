@@ -2,6 +2,25 @@
 
 What changed in each version for testers, newest first. A number such as #4 is the report that led to the change.
 
+## 1.8.3 · 1 January 2027
+
+**New**
+- The version you are running shows beside **Feedback** at the top of the Auction House window and `/gc`.
+- **Watching** now finds dips by itself. **Found by Goldchain** lists those that pass every test, and **Did not pass** says which test the others missed. Those that pass are in **Deals** and **Next up** too, so you no longer need to watch an item to get its dips. A dip needs at least five earlier ones on three different days, most of which recovered, and after a hotfix or new recipe changes an item, it starts again. This replaces **Dips often** and **Suggested to watch**.
+- Goldchain checks every item that sells daily for dips, and manages that itself. **You watch** holds only items you chose: watches you made from its suggestions, without a price or an amount to keep, no longer show there.
+- Right-click an item to **Watch** it or **Stop watching**.
+
+**Improved**
+- Deals has a **Total profit** column: what the whole suggested amount should make.
+- Deals and Next up leave out anything that makes less than 1g in total. Cheap goods count by the whole purchase, so bulk buys stay. Change it under **Settings → Thresholds**.
+- **Watching** says Buy far less often. Unless you set your own price or a number to keep, it now waits for a dip that should make at least 30% and has little stock listed.
+- Deals no longer checks prices by itself when you open it. Click an item to update just that one, or press **Refresh** for all of them.
+
+**Fixed**
+- Deals shows flips and recipes again when there are hundreds of profitable crafts.
+- Clicking an item in Deals, such as one under **Close to break-even**, no longer makes the list flicker and the item disappear. If it is sold out or too expensive now, its row stays and says so.
+- Buying a bank bag slot no longer shows "GoldchainScan has been blocked" after you have used a mailbox. Bags that were open before you used it now close when you leave.
+
 ## 1.5.25 · 31 December 2026
 
 **Improved**
